@@ -26,3 +26,12 @@ Salor Retail also supports stock reports, **barcode generation** from SKUs, adva
 ## Items
 
 ![Salor Retail Items Index](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_items_index.png)
+
+Salor Retail has a clean, optimized display of Items with Page Navigation Buttons for touchscreens.
+
+Salor Retail's Item's Support:
+
+* Regular Items
+* Grouped/Packaged Items
+* Negative Price Items
+* Items whose stock depends or influences another item (Cartons and Packs)
