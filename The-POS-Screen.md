@@ -2,5 +2,11 @@ The Salor POS interface is highly optimized from years of experience and custome
 
 ![Salor Retail POS Screen](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos.png)
 
-When you load this page, the SKU input is autofocused, and everytime you complete and action, it will be refocused to allow fast scanning of multiple items.
+When you load this page, the SKU input is autofocused, and everytime you complete an action, it will be refocused to allow fast scanning of multiple items.
+
+When you first begin, you don't have any items from your store in the database, and you don't have to. You can use Salor Retail like a calculator, just enter prices in the format (12.00, or 11.95) and it will create dynamic priced items for sale.
+
+Conversely, if you scan an unknown SKU into the system, it will automatically create the product for you, and the POS screen will allow you to edit the name, price, category, and tax profile right from the POS screen.
+
+![Unknown Item](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos_with_unknowsku.png)
 
