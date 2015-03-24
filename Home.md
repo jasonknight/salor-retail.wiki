@@ -37,3 +37,12 @@ Salor Retail's Item's Support:
 * Items whose stock depends or influences another item (Cartons and Packs)
 * Coupons (Are just a special kind of Item)
 * Gift Cards (Multi-state item, you sell it, then it becomes active and can be used to discount orders)
+
+# Geek++
+
+Your tech department will love Salor Because:
+
+* The entire system is accessible from the backend via and interactive console, all classes can be interacted with, and arbitrary code run!
+* The main system is uncompiled (only the thin client is compiled C++) so arbitrary changes can be made to the system.
+* Can be deployed as a gitrepo, and therefore forked on github!
+* Is written in Ruby and Javascript, so your tech team can get up to speed quickly!
