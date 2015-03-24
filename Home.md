@@ -35,3 +35,5 @@ Salor Retail's Item's Support:
 * Grouped/Packaged Items
 * Negative Price Items
 * Items whose stock depends or influences another item (Cartons and Packs)
+* Coupons (Are just a special kind of Item)
+* Gift Cards (Multi-state item, you sell it, then it becomes active and can be used to discount orders)
