@@ -13,3 +13,8 @@ Conversely, if you scan an unknown SKU into the system, it will automatically cr
 Clicking, or pressing on the NAME of the item will bring up this dialog:
 
 ![Edit item on POS screen dialog](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos_with_unknowsku_edit.png)
+
+The X button will DELETE THE ITEM. The Check will close the dialog, and the Money Icon will switch the type of item to a negative price or back to a positive price (Used for buying an item for a customer, giving lottery rewards and so on).
+
+If you wish to edit the name of the item, **be sure to click the OK Button** to save the edit.
+
