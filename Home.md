@@ -21,4 +21,8 @@ From the image above you can see that Salor Retail comes with many options:
 * Definable Payment Methods, add as many as you like!
 * Customizeable Buttons
 
-Salor Retail Also supports Stock Reports, barcode generation from SKUs, advanced and rigorous accounting procedures to avoid cheating (if you tamper with the system, it will show!), continuous order numbering, end of day  reports, change calculation, drawer counting mini-app to help at the end of the day, multiple users, even multiple uses at the same register (Requires employee code to complete an order).
+Salor Retail also supports stock reports, **barcode generation** from SKUs, advanced and rigorous accounting procedures to avoid cheating (**if you tamper with the system, it will show!**), continuous order numbering, end of day  reports, change calculation, drawer counting mini-app to help at the end of the day, **multiple users**, even multiple uses at the same register (**Requires employee code to complete an order**).
+
+## Items
+
+![Salor Retail Items Index](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_items_index.png)
