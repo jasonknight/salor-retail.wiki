@@ -1,0 +1,1 @@
+Once an order is made it cannot be altered. To refund an order simply create a new negative invoice, or scan in the items and switch the order to a buyback.
