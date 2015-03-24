@@ -1,4 +1,4 @@
-![Salor POS Main Screen](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos.png)
+![Salor Pos Screen](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos_with_dynamic_price_items.png)
 
 Salor Retail is a full featured Point of Sale system written entirely in open-source Ruby code. 
 
