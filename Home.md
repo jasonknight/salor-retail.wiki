@@ -47,3 +47,4 @@ Your tech department will love Salor Because:
 * Can be deployed as a gitrepo, and therefore forked on github!
 * Is written in Ruby and Javascript, so your tech team can get up to speed quickly!
 * The system can be accessed and managed remotely, if you get a Service Package from Red(E) Tools Ltd. We can login remotely to correct problems and update the system! You're never alone when you use Salor.
+* You can maintain a training(development) environment to train new employees!
