@@ -10,3 +10,6 @@ Conversely, if you scan an unknown SKU into the system, it will automatically cr
 
 ![Unknown Item](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos_with_unknowsku.png)
 
+Clicking, or pressing on the NAME of the item will bring up this dialog:
+
+![Edit item on POS screen dialog](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos_with_unknowsku_edit.png)
