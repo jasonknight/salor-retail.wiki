@@ -12,3 +12,11 @@ From left to right, the buttons:
 * Print multiple Labels/eTickets 
 * Barcode Sheet/Inventory Report
 * Download CSV of current View
+
+## New Item
+
+The only required fields are these:
+
+![](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_items_new_item_required.png)
+
+The rest of the fields are for advanced usage, 99% of the time you will never use them.
