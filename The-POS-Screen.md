@@ -18,3 +18,20 @@ The X button will DELETE THE ITEM. The Check will close the dialog, and the Mone
 
 If you wish to edit the name of the item, **be sure to click the OK Button** to save the edit.
 
+You can edit the price of the item by clicking on the Subtotal:
+
+![](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos_with_unknowsku_price_edit.png)
+
+This will popup a touchscreen friendly price edit field.
+
+To complete the order, press the big orange button on the top right:
+
+![](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos_with_unknowsku_price_edit.png)
+
+From this dialog you can enter the amount of money given and it will automatically show the change in RED. You can press one of the buttons on the left for common denominations.
+
+Finally you can Complete the Sale, or Complete and Print. 
+
+If you press Complete Sale, then the complete and print buttons will grey out, the order will be completed, and the dialog will remain (until you click close, or press enter).
+
+![](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos_with_unknowsku_complete_order_just_complete.png)
