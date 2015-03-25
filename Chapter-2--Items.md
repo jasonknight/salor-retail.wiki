@@ -26,3 +26,11 @@ If you do use the Buyback option you may also wish to scroll down to the advance
 Category can be safely left blank if you do not use them, but Tax Profile is required! even if it is 0! 
 
 The rest of the fields are for advanced usage, 99% of the time you will never use them.
+
+## Download CSV of the current view
+
+You can download the currently shown items (even if you searched for them) and edit them in bulk in LibreOffice (Excel might work as well).
+
+You can then drag/drop the edited file onto the drop area at the bottom of the list. Download a csv to get an idea of the format, it's very simple, tab delimited.
+
+You can open the db/schema.rb file to see all possible item keys which could be set, but that is a very advanced operation.
