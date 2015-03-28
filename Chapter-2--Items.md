@@ -34,3 +34,9 @@ You can download the currently shown items (even if you searched for them) and e
 You can then drag/drop the edited file onto the drop area at the bottom of the list. Download a csv to get an idea of the format, it's very simple, tab delimited.
 
 You can open the db/schema.rb file to see all possible item keys which could be set, but that is a very advanced operation.
+
+## Upload a CSV to the current view.
+
+Views which support CSV Uploads have a drop pad, where you can drag and drop .csv files to upload them.
+
+![](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_items_index_droppad.png)
