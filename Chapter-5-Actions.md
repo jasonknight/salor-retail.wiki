@@ -11,3 +11,17 @@ Here is an example of an action that gives a 10% rebate(discount) on a product w
 ![](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_action_location_rebate.png)
 
 As you can see, the code is very simple, and we suggest you always keep your actions simple. If you actually need something more complex, it may be a good idea to contact us to develop the feature for you, it may even be worthwhile to add it to the core code.
+
+## Discount After Threshold
+
+From the source code:
+
+      # Welcome to one of the most complicated bits of code in the system.
+      # The basic idea:
+
+      # The action.value is a float from 0-1.0 That represents the amount of the
+      # price to discount once the threshold action.value2 is met.
+
+      # IF This action applies to a Category or a Location, then we need to get all the
+      # order items present in that Category or Location, and Discount the LEAST expensive
+      # item.
