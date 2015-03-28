@@ -25,3 +25,24 @@ From the source code:
       # IF This action applies to a Category or a Location, then we need to get all the
       # order items present in that Category or Location, and Discount the LEAST expensive
       # item.
+
+Discounting After Threshold is a round about way to say: By x get x+1 free, or discounted. So if you sell Notebooks for $1 and if someone buys 4 they get the 5th free, then you would create an Action with a value of 1.0 (Full purchase price discount) and Value 2 set to 5. 
+
+I suppose it would have been better named "Discount exactly at threshold" but c'est la vie. This means that for every 4 Notebooks + 1 (5) The +1 will be free:
+
+### Step by step totals
+
+This is for a Discount after threshold with a value of 1.0 and a value2 of 5 (i.e. buy 4 get 1)
+
+* 1 x Notebook = $1
+* 2 x Notebook = $2
+* 3 x Notebook = $3
+* 4 x Notebook = $4
+* 5 x Notebook = $4
+* 6 x Notebook = $5
+* 7 x Notebook = $6
+* 8 x Notebook = $7
+* 9 x Notebook = $8
+* 10 x Notbook = $80
+
+A simple trick to remember is that: Whatever the number you have to buy to get the discount, add 1. So if they have to buy 10 and get the 11th free, then value2 should be 11, not 10.
