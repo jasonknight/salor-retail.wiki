@@ -1,0 +1,1 @@
+Please use the issue tracker on github to report bugs. Please include as much detail as possible, what you were doing, what you were trying to accomplish, what the expected result should have been, and what the result really was.
