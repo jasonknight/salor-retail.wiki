@@ -1,6 +1,6 @@
 Sometimes what you need to do with a product is both variable and based on some kind of conditions that are too complicated to be a general feature of Salor Retail. For this purpose, Actions are provided.
 
-Actions take place when certain events are encountered, the most important being `add_to_order`. 
+Actions take place when certain events are encountered, the most important being `add_to_order`.  Actions can be scoped to apply to a single item, an item in a category, or an item in a certain location.
 
 For ease of use, Actions have some common pre-programmed logic to them, like multiplying the price, or subtracting from it. 
 
