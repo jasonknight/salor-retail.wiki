@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_header_menu.png)
+
 Clicking on the yellow coin just above the logged in username on the header menu will open the Cash Drop and Payout dialog window.
 
 ![](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_cash_drop_dialog.png)
