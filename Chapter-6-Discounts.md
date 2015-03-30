@@ -1,0 +1,1 @@
+**Discounts are now deprecated, use Actions instead.**
