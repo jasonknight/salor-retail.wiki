@@ -40,15 +40,3 @@ The dialog remains so that you can possibly use the Print a4 Receipt that is on 
 
 When you press Print the dialog will also remain on the screen so that you can give change. IF you accidentally close this dialog before giving change, don't worry! You can get the information back by pressing the Orders button just above the Green Sale Total bar. Note: There are two orders buttons on the POS page. One has an icon with a Bag and a $ symbol, the other has a Push Pin. The one you want is the Push Pin on what is called the **POS Menu**.
 
-Here is an image:
-
-![](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos_menu.png)
-
-The Buttons, in order from Left to Right are:
-
-* Create a new empty order (The current one is still there, and you can come back to it later)
-* Configuration options for this Order
-* View Open orders, and Last Completed Orders (Allows to reprint receipt, and see finale change calculation)
-* Display the Buttons Popup
-* Search for an Item (Just like Google :))
-* Open the Cash Drawer (Only if Cash Drawer is connected to the Thermal Printer)
