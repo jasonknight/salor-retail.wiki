@@ -35,3 +35,12 @@ From left to right:
 ## POS Menu
 
 ![](https://raw.githubusercontent.com/jasonknight/salor-retail/master/salor-retail/public/images/screen_shots/screen_pos_menu.png)
+
+The Buttons, in order from Left to Right are:
+
+* Create a new empty order (The current one is still there, and you can come back to it later)
+* Configuration options for this Order
+* View Open orders, and Last Completed Orders (Allows to reprint receipt, and see finale change calculation)
+* Display the Buttons Popup
+* Search for an Item (Just like Google :))
+* Open the Cash Drawer (Only if Cash Drawer is connected to the Thermal Printer)
